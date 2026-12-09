@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"갈릴리 산지 (Galilee mountains)","kind":"label"},"geometry":{"type":"Point","coordinates":[35.3,32.82]}},{"type":"Feature","properties":{"name":"사마리아 산지 (Samaria mountains)","kind":"label"},"geometry":{"type":"Point","coordinates":[35.22,32.33]}}]}
